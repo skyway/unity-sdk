@@ -11,16 +11,18 @@ Enterprise プランをご契約のお客様はテクニカルサポートをご
 
 ## 対応バージョン
 
-- Unity: 2022.3.53f1
+- Unity: 6000.7.1f1
 - Android: 8.0(APIレベル26)以上
   - Android エミュレータについては現在非対応です。
 - Windows: 10以上(x64)
+- iOS: 13.0以上
 
 ## クイックスタート
 
 以下をご覧ください。
 - [Android](https://skyway.ntt.com/ja/docs/user-guide/unity-sdk/quickstart-android/)
 - [Windows](https://skyway.ntt.com/ja/docs/user-guide/unity-sdk/quickstart-windows/)
+- [iOS](https://skyway.ntt.com/ja/docs/user-guide/unity-sdk/quickstart-ios/)
 
 ## APIリファレンス
 
